@@ -1,0 +1,59 @@
+@use "sass:color";
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+.hero-section {
+  background: linear-gradient(180deg, $color-bg-soft 0%, $color-bg-light 100%);
+  padding: 6.5rem 0 4rem;
+  text-align: center;
+
+  h1 {
+    margin-bottom: 1rem;
+  }
+
+  p.lead {
+    max-width: 640px;
+    margin: 0 auto 2rem;
+    font-size: 1.15rem;
+    color: $color-gray-dark;
+  }
+}
+
+.page-hero {
+  background-color: $color-black;
+  color: $color-white;
+  padding: 4.5rem 0 3rem;
+  text-align: center;
+
+  .eyebrow {
+    color: color.adjust($color-blue, $lightness: 12%);
+  }
+
+  h1 {
+    color: $color-white;
+    margin-bottom: 0.5rem;
+  }
+
+  p {
+    color: rgba($color-white, 0.7);
+    max-width: 560px;
+    margin: 0 auto;
+  }
+
+  .breadcrumb-custom {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    font-size: 0.85rem;
+    color: rgba($color-white, 0.55);
+    margin-bottom: 1.25rem;
+
+    a {
+      color: rgba($color-white, 0.75);
+
+      &:hover {
+        color: $color-white;
+      }
+    }
+  }
+}

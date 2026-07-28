@@ -1,0 +1,18 @@
+// Punto de entrada único de SASS para Mundo Apple
+// Orden: abstracts -> base -> componentes -> layout -> páginas
+@use "abstracts/variables";
+@use "abstracts/mixins";
+
+@use "base/reset";
+@use "base/typography";
+
+@use "components/bootstrap-overrides";
+@use "components/navbar";
+@use "components/buttons";
+@use "components/cards";
+@use "components/footer";
+
+@use "layout/hero";
+
+@use "pages/home";
+@use "pages/product";

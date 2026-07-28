@@ -1,0 +1,99 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+// Tarjeta de categoría de producto (index)
+.product-card {
+  display: block;
+  background-color: $color-bg-light;
+  border-radius: $radius-lg;
+  padding: 2.5rem 1.5rem 2rem;
+  text-align: center;
+  height: 100%;
+  @include card-hover-lift;
+
+  .product-card__img-wrap {
+    @include flex-center;
+    height: 200px;
+    margin-bottom: 1.5rem;
+
+    img {
+      max-height: 100%;
+      width: auto;
+      margin: 0 auto;
+      @include transition-props(transform);
+    }
+  }
+
+  &:hover .product-card__img-wrap img {
+    transform: scale(1.08) rotate(-1deg);
+  }
+
+  h3 {
+    margin-bottom: 0.35rem;
+  }
+
+  .product-card__cta {
+    @include flex-center;
+    gap: 0.35rem;
+    color: $color-blue;
+    font-weight: 500;
+    font-size: 0.95rem;
+    margin-top: 1rem;
+
+    svg {
+      @include transition-props(transform);
+    }
+  }
+
+  &:hover .product-card__cta svg {
+    transform: translateX(4px);
+  }
+}
+
+// Tarjeta de modelo (páginas de producto)
+.model-card {
+  background-color: $color-white;
+  border: 1px solid $color-border;
+  border-radius: $radius-md;
+  overflow: hidden;
+  height: 100%;
+  @include card-hover-lift;
+
+  .model-card__media {
+    background-color: $color-bg-light;
+    @include flex-center;
+    padding: 2rem;
+    min-height: 260px;
+
+    img {
+      max-height: 220px;
+      width: auto;
+    }
+  }
+
+  .model-card__body {
+    padding: 1.75rem;
+  }
+
+  .model-card__specs {
+    margin: 1rem 0 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+
+    li {
+      display: flex;
+      gap: 0.5rem;
+      font-size: 0.92rem;
+      color: $color-gray-dark;
+
+      strong {
+        color: $color-black;
+        min-width: 110px;
+        flex-shrink: 0;
+      }
+    }
+  }
+}

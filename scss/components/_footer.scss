@@ -1,0 +1,64 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+.footer-custom {
+  background-color: $color-black;
+  color: $color-gray;
+  padding: 3.5rem 0 1.5rem;
+
+  a {
+    color: $color-gray;
+    @include transition-props(color);
+
+    &:hover {
+      color: $color-white;
+    }
+  }
+
+  .footer-custom__brand {
+    color: $color-white;
+    font-weight: 700;
+    font-size: 1.1rem;
+    margin-bottom: 0.75rem;
+    display: block;
+  }
+
+  .footer-custom__contact-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+    margin: 0 0 2rem;
+    padding: 0;
+  }
+
+  .footer-custom__contact-list a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    font-size: 0.95rem;
+
+    svg {
+      width: 20px;
+      height: 20px;
+      flex-shrink: 0;
+      @include transition-props(transform);
+    }
+
+    &:hover svg {
+      transform: translateY(-3px);
+    }
+  }
+
+  hr {
+    border-color: rgba($color-white, 0.12);
+    margin: 1.5rem 0;
+  }
+
+  .footer-custom__bottom {
+    font-size: 0.82rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0.5rem;
+  }
+}

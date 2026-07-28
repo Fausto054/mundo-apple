@@ -1,0 +1,21 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+.section-models {
+  padding: $section-padding-y 0;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-weight: 500;
+  color: $color-blue;
+  margin-bottom: 1.5rem;
+  @include transition-props(gap);
+
+  &:hover {
+    gap: 0.7rem;
+    color: $color-blue-dark;
+  }
+}

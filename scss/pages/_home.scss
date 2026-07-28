@@ -1,0 +1,30 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+.section-products {
+  padding: $section-padding-y 0;
+
+  .section-heading {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto 3rem;
+  }
+}
+
+// Animación de entrada aplicada vía JS (IntersectionObserver) sobre .reveal-up
+.reveal-up {
+  opacity: 0;
+  transform: translateY(30px);
+  @include transition-props(opacity, transform);
+
+  &.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@for $i from 1 through 6 {
+  .reveal-up:nth-child(#{$i}) {
+    transition-delay: #{$i * 0.08}s;
+  }
+}

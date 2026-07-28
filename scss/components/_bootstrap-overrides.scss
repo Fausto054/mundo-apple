@@ -1,0 +1,20 @@
+@use "../abstracts/variables" as *;
+
+// Sobrescribe las variables CSS de Bootstrap para que sus componentes
+// (navbar, botones, focus ring, links) hereden la identidad de Mundo Apple
+// en lugar del azul/gris genérico del framework.
+:root {
+  --bs-primary: #{$color-blue};
+  --bs-primary-rgb: 0, 113, 227;
+  --bs-link-color: #{$color-blue};
+  --bs-link-hover-color: #{$color-blue-dark};
+  --bs-body-color: #{$color-gray-dark};
+  --bs-body-font-family: #{$font-main};
+  --bs-focus-ring-color: rgba(0, 113, 227, 0.25);
+  --bs-border-radius: #{$radius-sm};
+  --bs-border-radius-lg: #{$radius-md};
+}
+
+.navbar-toggler:focus {
+  box-shadow: 0 0 0 0.2rem var(--bs-focus-ring-color);
+}
