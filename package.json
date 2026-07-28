@@ -1,0 +1,13 @@
+{
+  "name": "mundo-apple",
+  "version": "1.0.0",
+  "description": "Sitio institucional estatico Mundo Apple (HTML + SASS)",
+  "private": true,
+  "scripts": {
+    "sass:build": "sass scss/main.scss css/main.css --style=compressed --no-source-map",
+    "sass:watch": "sass scss/main.scss css/main.css --watch"
+  },
+  "devDependencies": {
+    "sass": "^1.102.0"
+  }
+}
